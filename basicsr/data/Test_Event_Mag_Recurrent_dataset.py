@@ -218,7 +218,7 @@ class TestEventMagRecurrentDataset(data.Dataset):
 
         blur0_path = image_paths[0]
         # print('blur0_path:{}'.format(blur0_path))
-        seq = blur0_path.split('/')[-4] +  '__' + blur0_path.split('/')[-3]
+        seq = blur0_path.replace('\\', '/').split('/')[-4] + '__' + blur0_path.replace('\\', '/').split('/')[-3]
         origin_index = os.path.basename(blur0_path).split('.')[0]
 
         return {'lq': img_lqs, 'voxel': voxels, 'seq': seq, 'origin_index': origin_index}
