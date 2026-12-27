@@ -1,7 +1,7 @@
 addict
 future
 lmdb
-numpy>=1.17
+numpy==1.23.5
 opencv-python
 Pillow
 pyyaml
@@ -13,3 +13,4 @@ torch>=1.7
 torchvision
 tqdm
 yapf
+matplotlib
